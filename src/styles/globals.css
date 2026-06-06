@@ -1,0 +1,103 @@
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Inter:wght@400;500;600;700&family=Nunito+Sans:wght@700;800;900&display=swap");
+
+:root {
+  color-scheme: light;
+  --font-logo: "Baloo 2", cursive;
+  --font-heading: "Nunito Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --cream: #fffaf1;
+  --cream-2: #f7efe4;
+  --card: #fffefd;
+  --peach: #f1b39f;
+  --coral: #cf6f67;
+  --coral-dark: #a95451;
+  --lavender: #8b7cb0;
+  --lavender-soft: #f6e9f5;
+  --sage: #cddbc5;
+  --plum: #382044;
+  --brown: #6b5045;
+  --muted: #75616f;
+  --shadow: 0 22px 60px rgba(67, 38, 52, 0.14);
+  --shadow-soft: 0 12px 30px rgba(67, 38, 52, 0.1);
+  --radius-xl: 34px;
+  --radius-lg: 26px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--plum);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top right, rgba(246, 211, 226, 0.5), transparent 34rem),
+    linear-gradient(180deg, var(--cream) 0%, #ffffff 52%, var(--cream) 100%);
+}
+
+body,
+button,
+input {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  display: block;
+}
+
+button {
+  border: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  letter-spacing: 0;
+}
+
+p {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
